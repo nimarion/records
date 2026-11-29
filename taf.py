@@ -69,7 +69,7 @@ if __name__ == '__main__':
             df = pd.merge(df, areaMapping, on="Country", how="left")
             df = df.drop(columns=["area", "Country"], errors="ignore")
             df = df.rename(columns={"AreaId": "Type"})
-            df["Type"] = df["Type"].fillna(0)
+            df["Type"] = df["Type"].fillna("0")
 
         # Bei nationalen Rekorden und Bestleistungen wird die Nation als Typ verwendet 
         # damit die Rekorde nur für Athleten aus dem eigenen Land angezeigt werden

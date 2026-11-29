@@ -100,35 +100,41 @@ if __name__ == '__main__':
                     if arearecordCleanup:
                         technical_rows = technical_rows.sort_values(
                             ['Discipline', 'Area', 'Performance'], ascending=[True, True, False])
-                        technical_rows = technical_rows.groupby(['Area', 'Discipline']).apply(
-                            lambda x: x[x['Performance'] == x['Performance'].max()]).reset_index(drop=True)
+                        technical_rows = technical_rows[
+                            technical_rows['Performance'] == technical_rows.groupby(['Area', 'Discipline'])['Performance'].transform('max')
+                        ].reset_index(drop=True)
                     elif worldrecordCleanup:
                         technical_rows = technical_rows.sort_values(
                             ['Discipline', 'Performance'], ascending=[True, False])
-                        technical_rows = technical_rows.groupby(['Discipline']).apply(
-                            lambda x: x[x['Performance'] == x['Performance'].max()]).reset_index(drop=True)
+                        technical_rows = technical_rows[
+                            technical_rows['Performance'] == technical_rows.groupby(['Discipline'])['Performance'].transform('max')
+                        ].reset_index(drop=True)
                     elif nationalrecordCleanup:
                         technical_rows = technical_rows.sort_values(
                             ['Nation', 'Performance'], ascending=[True, False])
-                        technical_rows = technical_rows.groupby('Nation').apply(
-                            lambda x: x[x['Performance'] == x['Performance'].max()]).reset_index(drop=True)
+                        technical_rows = technical_rows[
+                            technical_rows['Performance'] == technical_rows.groupby('Nation')['Performance'].transform('max')
+                        ].reset_index(drop=True)
 
                 if not non_technical_rows.empty:
                     if arearecordCleanup:
                         non_technical_rows = non_technical_rows.sort_values(
                             ['Discipline', 'Area', 'Performance'], ascending=[True, True, True])
-                        non_technical_rows = non_technical_rows.groupby(['Area', 'Discipline']).apply(
-                            lambda x: x[x['Performance'] == x['Performance'].min()]).reset_index(drop=True)
+                        non_technical_rows = non_technical_rows[
+                            non_technical_rows['Performance'] == non_technical_rows.groupby(['Area', 'Discipline'])['Performance'].transform('min')
+                        ].reset_index(drop=True)
                     elif worldrecordCleanup:
                         non_technical_rows = non_technical_rows.sort_values(
                             ['Discipline', 'Performance'], ascending=[True, True])
-                        non_technical_rows = non_technical_rows.groupby(['Discipline']).apply(
-                            lambda x: x[x['Performance'] == x['Performance'].min()]).reset_index(drop=True)
+                        non_technical_rows = non_technical_rows[
+                            non_technical_rows['Performance'] == non_technical_rows.groupby(['Discipline'])['Performance'].transform('min')
+                        ].reset_index(drop=True)
                     elif nationalrecordCleanup:
                         non_technical_rows = non_technical_rows.sort_values(
                             ['Nation', 'Performance'], ascending=[True, True])
-                        non_technical_rows = non_technical_rows.groupby('Nation').apply(
-                            lambda x: x[x['Performance'] == x['Performance'].min()]).reset_index(drop=True)
+                        non_technical_rows = non_technical_rows[
+                            non_technical_rows['Performance'] == non_technical_rows.groupby('Nation')['Performance'].transform('min')
+                        ].reset_index(drop=True)
 
                 outputDf = pd.concat(
                     [outputDf, technical_rows, non_technical_rows])
