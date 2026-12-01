@@ -1452,7 +1452,7 @@ NR;TAN;WEI;M;7.63;;Stellenbosch;RSA;Outdoor;2019-04-04;Anthony;Mwanga;TAN;1997;M
 NR;TGA;WEI;M;7.27;;Nuku'Alofa;TGA;Outdoor;2000-10-04;Tokaikolo;Latapu;TGA;;Male;
 NR;THA;WEI;M;8.05;1.3;Kobe;JPN;Outdoor;2011-07-10;Suphanara;Ayudara;THA;1992;Male;
 NR;TJK;WEI;M;8.18;1.3;Tallinn;URS;Outdoor;1988-07-05;Vasiliy;Sokov;TJK;1968;Male;
-NR;TKM;WEI;M;7.99;1.1;Budapest;HUN;Outdoor;1994-06-03;Vladimir;Malyavin;TKM;1973;Male;
+NR;TKM;WEI;M;7.99;;Budapest;HUN;Outdoor;1994-06-03;Vladimir;Malyavin;TKM;1973;Male;
 NR;TKS;WEI;M;8.06;1.8;Chula Vista;USA;Outdoor;2018-06-09;Ifeanyi;Otuonye;TKS;1994;Male;
 NR;TOG;WEI;M;8.0;0.8;Johannesburg;RSA;Outdoor;1999-09-15;Teko;Folligan;TOG;1976;Male;
 NR;TPE;WEI;M;8.4;0.3;Bangkok;THA;Outdoor;2023-07-15;Lin;Yu-Tang;TPE;2000;Male;
@@ -3620,7 +3620,7 @@ NR;CZE;100;M;10.16;1.7;Tábor;CZE;Outdoor;2018-07-18;Zdeněk;Stromšík;CZE;1994
 NR;CZE;100;M;10.16;1.6;Brno;CZE;Outdoor;2019-07-26;Jan;Veleba;CZE;1986;Male;
 NR;CZE;100;M;10.16;1.0;Zlín;CZE;Outdoor;2021-08-14;Dominik;Záleský;CZE;1995;Male;
 NR;DEN;100;M;10.11;-0.1;Hvidovre;DEN;Outdoor;2024-06-29;Simon;Hansen;DEN;1998;Male;
-NR;DJI;100;M;11.39;1.3;Vorst;BEL;Outdoor;2001-05-24;Ismael;Abdallah Ismael;DJI;1983;Male;
+NR;DJI;100;M;11.39;;Vorst;BEL;Outdoor;2001-05-24;Ismael;Abdallah Ismael;DJI;1983;Male;
 NR;DMA;100;M;10.33;1.9;Houston;USA;Outdoor;2008-05-03;Chris;Lloyd;DMA;1980;Male;
 NR;DOM;100;M;10.04;1.7;Fort-de-France;FRA;Outdoor;2023-05-27;José;González;DOM;1995;Male;
 NR;ECU;100;M;10.09;2.0;Medellín;COL;Outdoor;2013-05-25;Alex;Quiñónez;ECU;1989;Male;
@@ -10480,7 +10480,7 @@ NR;AUS;800;W;1:57.01;;Paris;FRA;Outdoor;2026-06-28;Sarah;Billings;AUS;1998;Femal
 NR;AUT;800;W;1:56.64;;Sydney;AUS;Outdoor;2000-09-25;Stephanie;Graf;AUT;1973;Female;
 NR;AZE;800;W;2:02.50;;Baku;AZE;Outdoor;2015-06-21;Anastasiya;Komarova;AZE;1993;Female;
 NR;BAH;800;W;2:04.82;;Atlanta;USA;Outdoor;1998-05-23;Vernetta;Rolle;BAH;1976;Female;
-NR;BAN;800;W;2:13.3;;Dhaka;BAN;Outdoor;1985-12-22;Sharmila;Ray Chakma;BAN;;Female;
+NR;BAN;800;W;2:13.3;;Dhaka;BAN;Outdoor;1985-12-22;Sharmila;Ray Chakma;BAN;1962;Female;
 NR;BAR;800;W;1:59.38;;Auburn;USA;Outdoor;2026-05-16;Layla;Haynes;BAR;2005;Female;
 NR;BDI;800;W;1:55.47;;Monaco;MON;Outdoor;2017-07-21;Francine;Niyonsaba;BDI;1993;Female;
 NR;BEL;800;W;1:58.31;;Hechtel;BEL;Outdoor;1998-08-01;Sandra;Stals;BEL;1975;Female;
@@ -11307,7 +11307,7 @@ NR;TGA;10H;W;14.35;;Melbourne;AUS;Outdoor;1997-03-02;Siulolo;Liku;TGA;1974;Femal
 NR;THA;10H;W;12.83;1.9;Sevilla;ESP;Outdoor;1999-08-27;Trecia;Roberts;THA;1971;Female;
 NR;TJK;10H;W;12.65;0.0;Sochi;URS;Outdoor;1984-05-19;Nadezhda;Bodrova;TJK;1961;Female;
 NR;TKM;10H;W;12.89;-0.8;Moskva;RUS;Outdoor;1994-05-29;Natalya;Yudakova;TKM;1965;Female;
-NR;TKS;10H;W;17.33;1.7;Basseterre;SKN;Outdoor;2015-04-04;Sanadia;Forbes;TKS;1998;Female;
+NR;TKS;10H;W;17.33;1.7;Basseterre;SKN;Outdoor;2015-04-04;Sanadia;Forbes;TKS;;Female;
 NR;TOG;10H;W;13.6;-0.2;Caen;FRA;Outdoor;2022-06-26;Naomi;Akakpo;TOG;2000;Female;
 NR;TPE;10H;W;12.93;0.0;München;FRG;Outdoor;1970-07-12;Chi;Cheng;TPE;1944;Female;
 NR;TTO;10H;W;12.85;1.1;Greensboro;USA;Outdoor;2010-05-29;Aleesha;Barber;TTO;1987;Female;
