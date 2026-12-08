@@ -6,7 +6,7 @@ AL;2;WEI;WJU20;6.56;;Clemson Indoor Track & Field Complex;USA;Indoor;2026-01-30;
 AL;2;400;WJU20;50.83;;Un. of Kentucky Outdoor Track Facility;USA;Outdoor;2026-05-30;Skyler;Franklin;USA;2007;Female;14852910
 AL;2;MEI;WJU20;4:25.91;;Boston Univ. Track & Tennis Center;USA;Indoor;2026-02-14;Claire;Stegall;USA;2007;Female;15036906
 AL;2;40H;WJU20;56.13;;Hayward Field;USA;Outdoor;2026-06-19;Natalie;Dumas;USA;2008;Female;15137056
-AL;2;3K0;WJU20;9:02.77;;Boston Univ. Track & Tennis Center;USA;Indoor;2026-02-14;Abigail;Hennessy;USA;2008;Female;15076680.0
+AL;2;3K0;WJU20;8:47.87;;Boston Univ. Track & Tennis Center;USA;Indoor;2026-12-04;Claire;Stegall;USA;2007;Female;15036906.0
 AL;2;11H;MJU20;13.22;1.5;Spec Towns Track;USA;Outdoor;2026-04-11;Le'Ezra;Brown;USA;2007;Male;14993481
 AL;2;HAM;WJU20;68.03;;Hayward Field;USA;Outdoor;2026-08-07;Burklie;Burton;USA;2007;Female;15197112
 AL;2;KUG;MJU20;18.81;;UVA Lanningan Field;USA;Outdoor;2026-04-17;Bryce;Thompson;USA;2007;Male;15097063
@@ -44,7 +44,7 @@ AL;2;2K0;MJU20;5:21.03;;JDL Fast Track;USA;Indoor;2026-02-14;Owen;Munn;USA;2008;
 AL;2;600;MJU20;1:14.15;;Armory Track&Field Center;USA;Indoor;2026-02-01;Cooper;Lutkenhaus;USA;2008;Male;15152457
 AL;2;WEI;MJU20;8.46;1.9;Stade Christian Plaziat;FRA;Outdoor;2026-06-13;Jorge;A. Hodelín;CUB;2007;Male;15111238
 AL;2;3KH;WJU20;10:08.30;;Hayward Field;USA;Outdoor;2026-06-18;Sierra;Wall;USA;2007;Female;15255542
-AL;2;1K0;MJU20;2:21.37;;Rector Fieldhouse;USA;Indoor;2026-02-07;Cole;Boone;USA;2007;Male;15125271
+AL;2;1K0;MJU20;2:21.23;;Boston Univ. Track & Tennis Center;USA;Indoor;2026-12-04;Henry;Risser;USA;2007;Male;15164833
 AL;2;10K;WJU20;32:08.83;;Hayward Field;USA;Outdoor;2026-06-11;Rylee;Blade;USA;2007;Female;15085822
 AL;2;100;WJU20;10.98;0.7;National Stadium;JAM;Outdoor;2026-03-25;Shanoya;Mikalia Douglas;JAM;2007;Female;15063835
 AL;2;600;WJU20;1:28.10;;Armory Track&Field Center;USA;Indoor;2026-02-01;Natalie;Dumas;USA;2008;Female;15137056.0
@@ -200,9 +200,9 @@ AL;1;200;MJU20;20.33;0.5;Percy Beard Track;USA;Outdoor;2026-04-17;Jake;Odey-Jord
 AL;1;2K0;WJU20;6:02.83;;Expocentro;POR;Indoor;2026-01-25;Mariana;Moreira;POR;2008;Female;15009659
 AL;1;WEI;WJU20;6.52;0.6;Hayward Field;USA;Outdoor;2026-08-06;Djelika;Diarra;FRA;2007;Female;15068424
 AL;1;400;WJU20;51.06;;Hayward Field;USA;Outdoor;2026-08-07;Anastazja;Kuś;POL;2007;Female;14954279
-AL;1;MEI;WJU20;4:40.61;;Fall Creek Pavilion;USA;Indoor;2026-03-02;Pauline;Schedler;AUT;2007;Female;15039128
+AL;1;MEI;WJU20;4:40.42;;Boston Univ. Track & Tennis Center;USA;Indoor;2026-12-04;Leni;Hirt;GER;2008;Female;15100796
 AL;1;40H;WJU20;55.19;;Stadio Guidobaldi;ITA;Outdoor;2026-07-19;Linda;Botková;CZE;2010;Female;15046442
-AL;1;3K0;WJU20;8:52.60;;Hayward Field;USA;Outdoor;2026-08-08;Carmen;Cernjul;SWE;2007;Female;14953813
+AL;1;3K0;WJU20;8:48.88;;Boston Univ. Track & Tennis Center;USA;Indoor;2026-12-04;Carmen;Cernjul;SWE;2007;Female;14953813
 AL;1;11H;MJU20;13.35;1.5;Slottsskogsvallen;SWE;Outdoor;2026-08-24;Anthony;Johnsen;NOR;2007;Male;15099049
 AL;1;HAM;WJU20;70.73;;Stadion;FIN;Outdoor;2026-06-10;Pinja;Kärhä;FIN;2007;Female;14914019
 AL;1;KUG;MJU20;17.89;;Anlage am Angelheim;GER;Outdoor;2026-05-30;Ștefan;Alexandru Ciobanu;ROU;2007;Male;14976965
@@ -341,6 +341,7 @@ AL;3;11H;MJU20;13.94;2.0;La Vicentina;ECU;Outdoor;2026-07-11;Jose;Luis Guevara;E
 AL;3;HAM;WJU20;60.46;;CeNARD;ARG;Outdoor;2026-04-18;Carmela;Cocco;ARG;2007;Female;15019561
 AL;3;KUG;MJU20;18.8;;CARD Pedro Candioti;ARG;Outdoor;2026-10-18;Alessandro;Borges;BRA;2007;Male;15038772
 AL;3;60H;WJU20;9.02;1.0;CNDA;BRA;Outdoor;2026-01-31;Luiza;Teixeira;BRA;2009;Female;15177594
+AL;3;60H;WJU20;9.02;;JDL Fast Track;USA;Indoor;2026-12-05;Julia;Aere;BRA;2007;Female;15177587
 AL;3;DRE;WJU20;13.38;1.6;Estadio Brigido Iriarte;VEN;Outdoor;2026-06-06;Yenifer;Mendoza;VEN;2007;Female;15163423
 AL;3;300;WJU20;39.5;;Estadio Brigido Iriarte;VEN;Outdoor;2026-05-16;Josnely;Ramírez;VEN;;Female;15239655
 AL;3;1K0;WJU20;2:50.42;;Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo;BRA;Outdoor;2026-10-09;Masiel;Flamand;BRA;2011;Female;15184297
