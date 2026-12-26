@@ -69,6 +69,8 @@ if __name__ == '__main__':
 
     for file in files:
         df = pd.read_csv(file)
+        if df.empty:
+            continue
         outputDf = pd.DataFrame()
 
         df['Result'] = df['Result'].astype(str)
@@ -138,6 +140,9 @@ if __name__ == '__main__':
 
                 outputDf = pd.concat(
                     [outputDf, technical_rows, non_technical_rows])
+
+        if outputDf.empty:
+            continue
 
         if arearecordCleanup:
             outputDf = outputDf.sort_values(
